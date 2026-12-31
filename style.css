@@ -763,3 +763,12 @@ html[dir=rtl] .skills-nav i { background-position: 100% 0; }
   .project-card-col2 img { height: auto; aspect-ratio: 1100 / 760; }
 }
 .footer a { color: inherit; text-decoration: underline; }
+@media (max-width: 600px) {
+  .navbar { flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; width: 100%; padding: 16px 8px 0; }
+  .navbar a { font-size: 0.9rem; white-space: nowrap; }
+  .navbar .lang-btn { padding: 2px 16px; }
+}
+@media (max-width: 600px) {
+  .navbar::after { content: ''; flex-basis: 100%; order: 1; }
+  .navbar .lang-btn { order: 2; }
+}
